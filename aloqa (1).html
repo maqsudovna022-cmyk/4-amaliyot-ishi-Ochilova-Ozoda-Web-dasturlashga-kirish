@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aloqa</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <strong>Telefon do'koni</strong>
+    <nav>
+      <a href="index.html">Bosh sahifa</a>
+      <a href="katalog.html">Katalog</a>
+      <a href="aloqa.html">Aloqa</a>
+      <button type="button" id="rejim">Tungi rejim</button>
+    </nav>
+  </header>
+  <main>
+    <h1>Aloqa</h1>
+    <form id="forma" novalidate>
+      <label for="ism">Ism</label>
+      <input id="ism" name="ism">
+      <small class="xato"></small>
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="ism@example.com">
+      <small class="xato"></small>
+      <label for="telefon">Telefon</label>
+      <input id="telefon" name="telefon" placeholder="+998901234567">
+      <small class="xato"></small>
+      <label for="xabar">Xabar</label>
+      <textarea id="xabar" name="xabar" rows="4"></textarea>
+      <small class="xato"></small>
+      <button type="submit">Yuborish</button>
+      <p id="natija" role="status"></p>
+    </form>
+  </main>
+  <script src="js/ui.js"></script>
+</body>
+</html>
